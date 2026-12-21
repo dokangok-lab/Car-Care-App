@@ -1,0 +1,36 @@
+{
+ "id": "./",
+ "name": "Meine Garage",
+ "short_name": "Garage",
+ "description": "Tankbuch, Kosten, Wartung und Dokumente für dein Auto",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0e1114",
+ "theme_color": "#0e1114",
+ "categories": [
+  "utilities",
+  "lifestyle"
+ ],
+ "icons": [
+  {
+   "src": "icon-mac-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-mac-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-mac-1024.png",
+   "sizes": "1024x1024",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "./",
+ "name": "Meine Garage",
+ "short_name": "Garage",
+ "description": "Tankbuch, Kosten, Wartung und Dokumente für dein Auto",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0e1114",
+ "theme_color": "#0e1114",
+ "categories": [
+  "utilities",
+  "lifestyle"
+ ],
+ "icons": [
+  {
+   "src": "icon-android-rund-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-android-rund-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-android-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-android-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-android-einfarbig-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "monochrome"
+  },
+  {
+   "src": "icon-android-einfarbig-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "monochrome"
+  }
+ ]
+}

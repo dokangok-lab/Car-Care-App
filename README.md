@@ -2,7 +2,11 @@
 
 Fahrzeug-App fürs Handy: Tankbuch, Kosten, Wartungsplaner, Rückrufe, Öle, Reifen, Dokumente. Alle Daten bleiben auf dem Gerät.
 
-**Installieren (iPhone):** Seite in Safari öffnen, Teilen, „Zum Home-Bildschirm“.
+**Installieren**
+- iPhone/iPad: in Safari öffnen, Teilen, „Zum Home-Bildschirm“
+- Android: in Chrome öffnen, Menü, „App installieren“
+- Windows: in Edge oder Chrome auf das Installieren-Symbol in der Adressleiste
+- Mac: in Safari „Ablage → Zum Dock hinzufügen“ oder in Chrome installieren
 
 ## Bilder
 - Range Rover (L405), 3D-Modell: Sloftm_Carz, CC BY 4.0, https://sketchfab.com/3d-models/range-rover-l405-69710b943776432b9f7b9f75842c15ff (freigestellt, Farbe angepasst, Schatten ergänzt)
