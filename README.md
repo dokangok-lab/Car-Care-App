@@ -12,7 +12,27 @@ Fahrzeug-App fürs Handy: Tankbuch, Kosten, Wartungsplaner, Rückrufe, Öle, Rei
 - Range Rover (L405), 3D-Modell: Sloftm_Carz, CC BY 4.0, https://sketchfab.com/3d-models/range-rover-l405-69710b943776432b9f7b9f75842c15ff (freigestellt, Farbe angepasst, Schatten ergänzt)
 - 2018 Volkswagen Tiguan R-Line Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Tiguan_R-Line_TSi_BlueMotion_4Motion_2.0_Front.jpg
 - 2018 SEAT Ibiza SE Technology Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_SEAT_Ibiza_SE_Technology_MPi_1.0_Front.jpg
+- 2020 Volkswagen Golf Style 1.5 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg
+- 2013 Volkswagen Golf SE BlueMotion Technology 1.4 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Golf_SE_BlueMotion_Technology_1.4_Front.jpg
+- 2018 Volkswagen Polo SE TSi 1.0 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Polo_SE_TSi_1.0_Front.jpg
+- 2018 Volkswagen T-Roc Front (1): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Volkswagen_T-Roc_Front_(1).jpg
+- 2019 Volkswagen Passat R-Line TDi 2.0 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Passat_R-Line_TDi_2.0_Front.jpg
+- 2019 Audi Q3 S Line 35 TDi S-A 2.0 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Audi_Q3_S_Line_35_TDi_S-A_2.0_Front.jpg
+- 2019 BMW 318d SE Automatic 2.0 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_BMW_318d_SE_Automatic_2.0_Front.jpg
+- 2018 BMW X3 xDrive20d M Sport Automatic 2.0 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_BMW_X3_xDrive20d_M_Sport_Automatic_2.0_Front.jpg
+- 2018 Mercedes-Benz A200 AMG Line Premium+ 1.3 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Mercedes-Benz_A200_AMG_Line_Premium%2B_1.3_Front.jpg
+- 2019 Mercedes-Benz C200 AMG Line Premium Automatic 1.5 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_C200_AMG_Line_Premium_Automatic_1.5_Front.jpg
+- 2019 Vauxhall Corsa SE NAV 1.2 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Vauxhall_Corsa_SE_NAV_1.2_Front.jpg
+- 2018 Ford Focus Titanium EcoBoost 1.0 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_Titanium_EcoBoost_1.0_Front.jpg
+- 2017 Ford Fiesta Zetec Turbo 1.0 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Ford_Fiesta_Zetec_Turbo_1.0_Front.jpg
+- 2017 Skoda Octavia SE L TDi S-A Estate 2.0 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Skoda_Octavia_SE_L_TDi_S-A_Estate_2.0_Front.jpg
+- 2017 SEAT Leon FR Technology TSi facelift 1.4 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_SEAT_Leon_FR_Technology_TSi_facelift_1.4_Front.jpg
+- 2016 Fiat 500 Lounge 1.2 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Fiat_500_Lounge_1.2_Front.jpg
+- 2020 Toyota Yaris Design HEV CVT 1.5 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Toyota_Yaris_Design_HEV_CVT_1.5_Front.jpg
+- 2019 Tesla Model 3 Performance AWD Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Tesla_Model_3_Performance_AWD_Front.jpg
+- 2019 Renault Clio Iconic TCE 1.0 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_TCE_1.0_Front.jpg
+- 2017 Hyundai i30 Premium T-GDi Estate 1.4 Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Hyundai_i30_Premium_T-GDi_Estate_1.4_Front.jpg
 
-Fotos freigestellt und mit Schatten versehen, Lizenz der Bearbeitungen wie beim Original.
+Fotos freigestellt, Kennzeichen geleert, umfärbbar gemacht und mit Schatten versehen, Lizenz der Bearbeitungen wie beim Original.
 
 Symbole: Phosphor Icons (MIT). QR-Code: qrcode-generator von Kazuhiko Arase (MIT).
