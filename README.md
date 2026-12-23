@@ -8,6 +8,9 @@ Fahrzeug-App fürs Handy: Fahrtenbuch, Tankbuch, Kosten, Wartungsplaner, Rückru
 - Windows: in Edge oder Chrome auf das Installieren-Symbol in der Adressleiste
 - Mac: in Safari „Ablage → Zum Dock hinzufügen“ oder in Chrome installieren
 
+## Fahrten mit Standort
+Nur nach Zustimmung: Strecke über routing.openstreetmap.de (OSRM), Ortsnamen über photon.komoot.io oder nominatim.openstreetmap.org, Karte über tile.openstreetmap.org. Daten © OpenStreetMap-Mitwirkende (ODbL).
+
 ## Bilder
 - Seitenansichten (`autos/`, 917 Modelle, Liste in `autos.js`): Herstelleransichten, © jeweiliger Hersteller, übernommen aus dem Spiel „Autohändler“ (Car-Dealer-Mobile). Freigestellt und umfärbbar gemacht. Nur für diese private, kostenlose und nicht-kommerzielle App, keine Weiterverwendung. Auf Wunsch der Rechteinhaber werden Bilder sofort entfernt.
 - Range Rover (L405), 3D-Modell: Sloftm_Carz, CC BY 4.0, https://sketchfab.com/3d-models/range-rover-l405-69710b943776432b9f7b9f75842c15ff (freigestellt, Farbe angepasst, Schatten ergänzt)
