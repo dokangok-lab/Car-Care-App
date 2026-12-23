@@ -50,5 +50,20 @@
    "type": "image/png",
    "purpose": "monochrome"
   }
+ ],
+ "shortcuts": [
+  {
+   "name": "Fahrt eintragen",
+   "short_name": "Fahrt",
+   "description": "Kilometer und Verbrauch eintragen",
+   "url": "./#fahrt",
+   "icons": [
+    {
+     "src": "icon-android-rund-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
  ]
 }

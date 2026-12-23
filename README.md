@@ -1,6 +1,6 @@
 # Meine Garage
 
-Fahrzeug-App fürs Handy: Tankbuch, Kosten, Wartungsplaner, Rückrufe, Öle, Reifen, Dokumente. Alle Daten bleiben auf dem Gerät.
+Fahrzeug-App fürs Handy: Fahrtenbuch, Tankbuch, Kosten, Wartungsplaner, Rückrufe, Öle, Reifen, Dokumente. Alle Daten bleiben auf dem Gerät.
 
 **Installieren**
 - iPhone/iPad: in Safari öffnen, Teilen, „Zum Home-Bildschirm“
