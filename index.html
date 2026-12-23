@@ -21,6 +21,8 @@ if(p=='mac')document.querySelector('[rel=apple-touch-icon]').href='icon-mac-512.
 :root{color-scheme:dark;--bg:#0e1114;--bg2:#141a1e;--card:#1a1f24;--card2:#222930;--in:#262d34;--line:#ffffff14;--line2:#ffffff2b;--ink:#f5f7f8;--mut:#a2abb4;--peri:#a2abb4;--grn:#2bdc9b;--grnT:#3be3a6;--onG:#03231a;--blu:#3d63e6;--bluI:#8aa4ff;--org:#ffa04d;--red:#ff6e67;--seg:#303840;--pill:#2bdc9b22;--sh:0 1px 0 #ffffff0a inset,0 10px 26px #0004;--c1:#3be3a6;--c2:#7da2ff;--c3:#ffb35c;--c4:#ff8078;--glas:#14191ddb}
 html[data-ui=light]{color-scheme:light;--bg:#eef2f4;--bg2:#dfe8ea;--card:#fff;--card2:#f4f7f8;--in:#eff3f5;--line:#10202a17;--line2:#10202a38;--ink:#10181d;--mut:#55626c;--peri:#55626c;--grn:#1fcb8c;--grnT:#067a53;--bluI:#2f51cc;--org:#ad4e00;--red:#c02a22;--seg:#d6dee3;--pill:#d3f6e7;--sh:0 6px 20px #1a304012;--c1:#067a53;--c2:#2f51cc;--c3:#a75800;--c4:#c02a22;--glas:#fffffff0}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+:root{--sat:env(safe-area-inset-top)}body.unterwegs{--sat:0px}body.unterwegs header{top:calc(62px + env(safe-area-inset-top))}
+#live{position:sticky;top:0;z-index:8;padding:calc(6px + env(safe-area-inset-top)) 12px 6px;background:var(--bg)}#live>div{max-width:460px;margin:auto;display:flex;align-items:center;background:#000;color:#fff;border-radius:26px;height:50px;padding:0 5px 0 6px;border:1px solid #ffffff26}#live .lz{flex:1;display:flex;align-items:center;gap:10px;min-width:0;min-height:44px;text-align:left;padding-left:8px;color:#fff}#live .lz b{font-size:16px;font-variant-numeric:tabular-nums}#live .lz small{display:block;color:#b9c0c7;font-size:12.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#live .pk{width:11px;height:11px;border-radius:50%;background:#ffa04d;flex:none;animation:blink 1.6s infinite}@keyframes blink{50%{opacity:.35}}#live .en{background:#ffa04d;color:#241200;font-weight:700;border-radius:20px;height:40px;padding:0 16px;font-size:15px}@media(prefers-reduced-motion:reduce){#live .pk{animation:none}}
 html,body{touch-action:pan-x pan-y}
 html{min-height:calc(100% + env(safe-area-inset-top))}@supports(-webkit-touch-callout:none){@media(display-mode:standalone){body{min-height:calc(100vh + env(safe-area-inset-top))}}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Inter,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
@@ -30,7 +32,7 @@ a{color:var(--grnT)}h1,h2,h3,p{margin:0}svg{display:block}[hidden]{display:none!
 .i{width:25px;height:25px;fill:currentColor;flex:none}
 .big,strong{font-variant-numeric:tabular-nums}
 #app{max-width:760px;margin:auto;padding-bottom:calc(124px + env(safe-area-inset-bottom))}
-header{position:sticky;top:0;z-index:5;background:var(--glas);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 14px 10px}
+header{position:sticky;top:0;z-index:5;background:var(--glas);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid var(--line);padding:calc(10px + var(--sat)) 14px 10px}
 .top{display:flex;align-items:center;gap:10px;min-height:46px}.top h1{font-size:21px;font-weight:700;letter-spacing:-.4px;flex:1}
 .ib{width:44px;height:44px;display:grid;place-items:center;flex:none;border-radius:14px;position:relative;transition:background .15s}.ib:active{background:var(--seg)}header .ib{background:var(--card2);border:1px solid var(--line)}header .ib .i{width:21px;height:21px}
 .dot{position:absolute;top:-4px;right:-4px;background:var(--org);color:#2b1200;font-size:12px;font-weight:700;border-radius:10px;min-width:20px;text-align:center;line-height:20px;padding:0 4px}
@@ -87,6 +89,7 @@ nav .lauf span{background:var(--org);animation:puls 1.8s infinite}nav .lauf{colo
 </style>
 </head>
 <body>
+<div id="live" hidden></div>
 <div id="app"></div>
 <nav aria-label="Hauptmenü"><div id="nav"></div></nav>
 <div id="sheet" hidden></div><div id="toast" role="status" hidden></div>
