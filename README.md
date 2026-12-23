@@ -9,6 +9,7 @@ Fahrzeug-App fürs Handy: Tankbuch, Kosten, Wartungsplaner, Rückrufe, Öle, Rei
 - Mac: in Safari „Ablage → Zum Dock hinzufügen“ oder in Chrome installieren
 
 ## Bilder
+- Seitenansichten (`autos/`, 917 Modelle, Liste in `autos.js`): Herstelleransichten, © jeweiliger Hersteller, übernommen aus dem Spiel „Autohändler“ (Car-Dealer-Mobile). Freigestellt und umfärbbar gemacht. Nur für diese private, kostenlose und nicht-kommerzielle App, keine Weiterverwendung. Auf Wunsch der Rechteinhaber werden Bilder sofort entfernt.
 - Range Rover (L405), 3D-Modell: Sloftm_Carz, CC BY 4.0, https://sketchfab.com/3d-models/range-rover-l405-69710b943776432b9f7b9f75842c15ff (freigestellt, Farbe angepasst, Schatten ergänzt)
 - 2018 Volkswagen Tiguan R-Line Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Tiguan_R-Line_TSi_BlueMotion_4Motion_2.0_Front.jpg
 - 2018 SEAT Ibiza SE Technology Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_SEAT_Ibiza_SE_Technology_MPi_1.0_Front.jpg
