@@ -1,2 +1,0 @@
-Meine Garage V0.14 – 23.12.2026
-Laufende Fahrt mit Leiste, Mitteilung und Ankunftsfrage.
