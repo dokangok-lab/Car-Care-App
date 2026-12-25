@@ -8,6 +8,9 @@ Fahrzeug-App fürs Handy: Fahrtenbuch, Tankbuch, Kosten, Wartungsplaner, Rückru
 - Windows: in Edge oder Chrome auf das Installieren-Symbol in der Adressleiste
 - Mac: in Safari „Ablage → Zum Dock hinzufügen“ oder in Chrome installieren
 
+## Nur Hochformat
+Auf dem Handy bleibt die App immer im Hochformat. Android sperrt das über das Manifest. iPhones erlauben das nicht, dort dreht die App ihr Bild zurück.
+
 ## Design und Farben
 Sieben Designs (Standard, Pur, Sport, Weich, Glas, Klassik, Lucid Glass), jeweils hell und dunkel, dazu neun Farben, eigene Farbe oder die Farbe vom Auto. Zu finden unter Konto oder im Menü.
 

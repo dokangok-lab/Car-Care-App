@@ -1,2 +1,0 @@
-Meine Garage V0.31 – 25.12.2026
-„Lucid Glass“ als klares Glas. App lädt von selbst neu, wenn eine Datei fehlt.
