@@ -9,7 +9,7 @@ Fahrzeug-App fürs Handy: Fahrtenbuch, Tankbuch, Kosten, Wartungsplaner, Rückru
 - Mac: in Safari „Ablage → Zum Dock hinzufügen“ oder in Chrome installieren
 
 ## Design und Farben
-Sechs Designs (Standard, Pur, Sport, Weich, Glas, Klassik), jeweils hell und dunkel, dazu neun Farben, eigene Farbe oder die Farbe vom Auto. Zu finden unter Konto oder im Menü.
+Sieben Designs (Standard, Pur, Sport, Weich, Glas, Klassik, Lucid Glass), jeweils hell und dunkel, dazu neun Farben, eigene Farbe oder die Farbe vom Auto. Zu finden unter Konto oder im Menü.
 
 ## Tipps und Tricks
 Pflege, Reinigung und Technik passend zu Kraftstoff, Karosserie, Lack, Alter und Ausstattung. Eigene Texte nach ADAC, AUTO BILD, The AA und den in der App genannten Seiten.

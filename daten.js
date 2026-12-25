@@ -118,7 +118,7 @@ const NUMMERN=[{ma:/land ?rover/i,mo:/range rover(?!.*(sport|velar|evoque)).*(L4
 {"k":"wisch","n":"Heckwischer, 425 mm","i":"regen","s":"wischerblatt hinten","oe":[],"a":[["Bosch H 426","3 397 015 046"],["Bosch A 425 H","3 397 008 051"]],"h":"H 426 bis FIN FA999999."}]}];
 
 // Designs und Akzentfarben (Werte je Design stehen in index.html)
-const DESIGN=[['','Standard','Ruhig und klar'],['pur','Pur','Tiefschwarz oder reinweiß'],['sport','Sport','Kantig mit Streifen'],['weich','Weich','Rund, in deiner Farbe'],['glas','Glas','Durchsichtig mit Verlauf'],['klassik','Klassik','Warm mit Zeitungsschrift']];
+const DESIGN=[['','Standard','Ruhig und klar'],['pur','Pur','Tiefschwarz oder reinweiß'],['sport','Sport','Kantig mit Streifen'],['weich','Weich','Rund, in deiner Farbe'],['glas','Glas','Durchsichtig mit Verlauf'],['klassik','Klassik','Warm mit Zeitungsschrift'],['lucid','Lucid Glass','Ganz klares Glas, fast ohne Farbe']];
 const AKZ=[['Grün','#2bdc9b'],['Türkis','#1cc4d4'],['Blau','#2f6df0'],['Lila','#7c4df0'],['Pink','#d62f83'],['Rot','#d92f35'],['Orange','#ff8a1f'],['Gelb','#ffc81f'],['Silber','#b6c0ca']];
 
 // Tipps und Tricks. b = Bereich, k = Kennung, n = Titel, i = Symbol, t = kurz erklärt, s = Schritte, x = Vorsicht, tr = Trick, mon = Abstand in Monaten,
