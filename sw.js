@@ -1,8 +1,8 @@
-const CACHE='garage-v0.30';
+const CACHE='garage-v0.31';
 const D=['./','index.html','app.js','daten.js','autos.js','motoren.js','icons.js','qrcode.js','icon.svg'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(D)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('garage-')&&x!=CACHE&&x!='garage-autos').map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 // Erst Netz, sonst Speicher. Fremde Adressen (Spritpreise) bleiben unberuehrt.
-self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin)return;if(/\/autos\/.+\.webp$/.test(u.pathname))return e.respondWith(caches.open('garage-autos').then(c=>c.match(e.request).then(r=>r||fetch(e.request).then(r=>{if(r.ok)c.put(e.request,r.clone());return r}))));e.respondWith(fetch(e.request,{cache:'no-cache'}).then(r=>{if(r.ok){const k=r.clone();caches.open(CACHE).then(c=>c.put(e.request,k))}return r}).catch(()=>caches.match(e.request,{ignoreSearch:true})))});
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin)return;if(/\/autos\/.+\.webp$/.test(u.pathname))return e.respondWith(caches.open('garage-autos').then(c=>c.match(e.request).then(r=>r||fetch(e.request).then(r=>{if(r.ok)c.put(e.request,r.clone());return r}))));e.respondWith(fetch(e.request,{cache:'no-cache'}).then(r=>{if(r.ok){const k=r.clone();caches.open(CACHE).then(c=>c.put(e.request,k));return r}return caches.match(e.request,{ignoreSearch:true}).then(c=>c||r)}).catch(()=>caches.match(e.request,{ignoreSearch:true})))});
 // Tipp auf die Mitteilung zur laufenden Fahrt oeffnet die App
 self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(async l=>{if(l[0]){await l[0].focus().catch(()=>{});l[0].postMessage('fahrt')}else await self.clients.openWindow('./#fahrt')}))});

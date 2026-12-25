@@ -150,5 +150,9 @@ html[data-design=klassik] :is(h1,h2,h3,.big,.zahl strong),.dsv[data-design=klass
 <script src="autos.js"></script>
 <script src="motoren.js"></script>
 <script src="app.js"></script>
+<script>
+// Fehlt beim Laden eine Datei: einmal von selbst neu laden, danach Knopf zeigen statt leerer Seite
+addEventListener('load',()=>setTimeout(()=>{const a=document.querySelector('#app');if(a.innerHTML){try{sessionStorage.removeItem('neu')}catch(e){}return}let n=1;try{n=sessionStorage.getItem('neu');sessionStorage.setItem('neu',1)}catch(e){}if(!n)return location.reload();a.innerHTML='<main style="padding-top:35vh;text-align:center"><h2>Die App wurde nicht ganz geladen</h2><p class="mut" style="margin-bottom:18px">Deine Daten sind sicher. Prüfe die Verbindung und lade neu.</p><button class="btn" onclick="location.reload()">Neu laden</button></main>'},1000));
+</script>
 </body>
 </html>
