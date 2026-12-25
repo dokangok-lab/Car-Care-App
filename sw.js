@@ -1,4 +1,4 @@
-const CACHE='garage-v0.26';
+const CACHE='garage-v0.27';
 const D=['./','index.html','app.js','daten.js','autos.js','motoren.js','icons.js','qrcode.js','icon.svg'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(D)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('garage-')&&x!=CACHE&&x!='garage-autos').map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
