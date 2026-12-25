@@ -24,7 +24,7 @@ Nur nach Zustimmung: Strecke über routing.openstreetmap.de (OSRM), Ortsnamen ü
 `motoren.js`: Spiel „Autohändler“, eigene Ergänzungen und VCA Car Fuel Data 2000–2013 (Contains public sector information licensed under the Open Government Licence v2.0, https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/). Angaben ohne Gewähr, es gilt der Fahrzeugschein.
 
 ## Bilder
-- Seitenansichten (`autos/`, 917 Modelle, Liste in `autos.js`): Herstelleransichten, © jeweiliger Hersteller, übernommen aus dem Spiel „Autohändler“ (Car-Dealer-Mobile). Freigestellt und umfärbbar gemacht. Nur für diese private, kostenlose und nicht-kommerzielle App, keine Weiterverwendung. Auf Wunsch der Rechteinhaber werden Bilder sofort entfernt.
+- Seitenansichten (`autos/`, 940 Bilder, Liste in `autos.js`): Herstelleransichten, © jeweiliger Hersteller, übernommen aus dem Spiel „Autohändler“ (Car-Dealer-Mobile). Freigestellt und umfärbbar gemacht. Nur für diese private, kostenlose und nicht-kommerzielle App, keine Weiterverwendung. Auf Wunsch der Rechteinhaber werden Bilder sofort entfernt.
 - Range Rover (L405), 3D-Modell: Sloftm_Carz, CC BY 4.0, https://sketchfab.com/3d-models/range-rover-l405-69710b943776432b9f7b9f75842c15ff (freigestellt, Farbe angepasst, Schatten ergänzt)
 - 2018 Volkswagen Tiguan R-Line Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Tiguan_R-Line_TSi_BlueMotion_4Motion_2.0_Front.jpg
 - 2018 SEAT Ibiza SE Technology Front: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_SEAT_Ibiza_SE_Technology_MPi_1.0_Front.jpg

@@ -1,4 +1,4 @@
-// Fahrzeugbilder aus dem Spiel Autohändler: [Kennung, Datei (0 = Kennung), Marke, Modell, Generation, von, bis (0 = heute), Klasse, Breite, Höhe, bunte Vorlage]
+// Fahrzeugbilder aus dem Spiel Autohändler: [Kennung, Datei (0 = Kennung), Marke, Modell, Generation, von, bis (0 = heute), Klasse, Breite, Höhe, bunte Vorlage, Wörter für eine Ausführung („a b|c“, leer = nur von Hand wählbar)]
 const AUTOS=[
 ["alfa-147",0,"Alfa Romeo","147","937 (Facelift)",2004,2010,"Kompakt",586,226,0],
 ["alfa-159",0,"Alfa Romeo","159","939 Limousine",2005,2011,"Limousine",586,200,0],
@@ -404,7 +404,7 @@ const AUTOS=[
 ["land-rover-discovery-4",0,"Land Rover","Discovery","IV (L319)",2009,2016,"SUV",586,239,0],
 ["land-rover-discovery-sport",0,"Land Rover","Discovery Sport","(L550)",2015,2019,"SUV",586,228,0],
 ["land-rover-freelander-2",0,"Land Rover","Freelander","II (L359)",2006,2012,"SUV",586,235,0],
-["land-rover-range-rover-4-fl",0,"Land Rover","Range Rover","IV (L405, Facelift)",2018,2021,"SUV",586,221,0],
+["land-rover-range-rover-4-fl","land-rover-range-rover-4-fl-2","Land Rover","Range Rover","IV (L405, Facelift)",2018,2021,"SUV",1172,455,0],
 ["land-rover-range-rover-4",0,"Land Rover","Range Rover","IV (L405)",2012,2017,"SUV",586,228,0],
 ["range-rover-evoque-2",0,"Land Rover","Range Rover Evoque","II (L551)",2019,0,"SUV",586,221,0],
 ["range-rover-evoque-1",0,"Land Rover","Range Rover Evoque","I (L538)",2011,2015,"SUV",586,223,0],
@@ -916,5 +916,29 @@ const AUTOS=[
 ["skoda-superb-4-combi",0,"Škoda","Superb Combi","IV (3J)",2024,0,"Kombi",586,190,0],
 ["skoda-superb-3-combi-fl",0,"Škoda","Superb Combi","III (3V, Facelift)",2019,2023,"Kombi",586,191,0],
 ["skoda-superb-3",0,"Škoda","Superb Combi","III (3V)",2015,2019,"Kombi",586,192,0],
-["skoda-yeti",0,"Škoda","Yeti","(5L)",2009,2013,"SUV",586,309,0]
+["skoda-yeti",0,"Škoda","Yeti","(5L)",2009,2013,"SUV",586,309,0],
+// Ausführungen: Facelift, Sportversionen und Linien
+["vw-golf-6-r",0,"VW","Golf R","VI (5K)",2009,2012,"Kompakt",586,221,0,"r"],
+["vw-golf-7-gti-fl",0,"VW","Golf GTI","VII (5G, Facelift)",2017,2020,"Kompakt",625,217,0,"gti"],
+["vw-golf-7-r-fl",0,"VW","Golf R","VII (5G, Facelift)",2017,2020,"Kompakt",606,232,0,"r"],
+["vw-golf-7-led",0,"VW","Golf","VII (5G, mit LED-Licht)",2012,2020,"Kompakt",643,220,0,""],
+["vw-golf-7-rfront",0,"VW","Golf","VII (5G, R-Stoßfänger und LED)",2012,2020,"Kompakt",643,220,0,""],
+["vw-golf-7-variant-led",0,"VW","Golf Variant","VII (BA5, mit LED-Licht)",2013,2020,"Kombi",678,221,0,""],
+["vw-golf-7-variant-rfront",0,"VW","Golf Variant","VII (BA5, R-Stoßfänger und LED)",2013,2020,"Kombi",678,221,0,""],
+["vw-golf-8-gti-fl",0,"VW","Golf GTI","VIII (CD, Facelift)",2024,0,"Kompakt",614,225,0,"gti"],
+["vw-golf-8-gti50",0,"VW","Golf GTI Edition 50","VIII (CD, Facelift)",2026,0,"Kompakt",605,212,0,"gti edition 50"],
+["vw-id3-gtx-fi",0,"VW","ID.3 GTX Fire+Ice","E1",2025,0,"Elektro",564,218,0,"fire ice"],
+["vw-id7t-pro",0,"VW","ID.7 Tourer","ED (Pro)",2024,0,"Elektro",586,195,0,"pro"],
+["vw-id7t-probs",0,"VW","ID.7 Tourer","ED (Black Style)",2024,0,"Elektro",586,195,0,"black"],
+["vw-id7t-gtx",0,"VW","ID.7 Tourer GTX","ED",2024,0,"Elektro",586,195,0,"gtx"],
+["vw-idpolo-gti",0,"VW","ID. Polo GTI","MEB+",2026,0,"Elektro",586,235,0,"gti"],
+["vw-polo-fl-trend",0,"VW","Polo","VI (AE1, Facelift, Trend)",2021,0,"Kleinwagen",588,241,0,"trend"],
+["vw-polo-fl-style",0,"VW","Polo","VI (AE1, Facelift, Style)",2021,0,"Kleinwagen",588,240,0,"style"],
+["vw-polo-fl-rline",0,"VW","Polo","VI (AE1, Facelift, R-Line)",2021,0,"Kleinwagen",588,240,0,"rline"],
+["vw-t-roc-2-rl",0,"VW","T-Roc","II (R-Line)",2025,0,"SUV",613,226,0,"rline"],
+["vw-trocc-fun",0,"VW","T-Roc Cabrio","A1 FL (FUN)",2022,0,"SUV",586,209,0,"fun"],
+["vw-trocc-rline",0,"VW","T-Roc Cabrio","A1 FL (R-Line)",2022,0,"SUV",586,209,0,"rline"],
+["vw-trocc-rlinebs",0,"VW","T-Roc Cabrio","A1 FL (R-Line Black Style)",2022,0,"SUV",586,209,0,"rline black"],
+["vw-trocc-stylebs",0,"VW","T-Roc Cabrio","A1 FL (Style, Black Style)",2022,0,"SUV",586,209,0,"style black"],
+["vw-tiguan-3-rl",0,"VW","Tiguan","III (CT1, R-Line)",2024,0,"SUV",627,241,0,"rline|edition 20"]
 ];
