@@ -51,4 +51,4 @@ Nur nach Zustimmung: Strecke über routing.openstreetmap.de (OSRM), Ortsnamen ü
 
 Fotos freigestellt, Kennzeichen geleert, umfärbbar gemacht und mit Schatten versehen, Lizenz der Bearbeitungen wie beim Original.
 
-Symbole: Phosphor Icons (MIT). Schrift `schrift-80er.woff2`: VT323 von Peter Hull (SIL Open Font License 1.1, https://openfontlicense.org). QR-Code: qrcode-generator von Kazuhiko Arase (MIT).
+Kennzeichen-Schrift `kennzeichen-*.woff2`: GL-Nummernschild von Gutenberg Labo (https://github.com/Gutenberg-Labo/GL-Nummernschild, frei nutzbar und änderbar, ohne Gewähr), auf die nötigen Zeichen gekürzt. Symbole: Phosphor Icons (MIT). Schrift `schrift-80er.woff2`: VT323 von Peter Hull (SIL Open Font License 1.1, https://openfontlicense.org). QR-Code: qrcode-generator von Kazuhiko Arase (MIT).

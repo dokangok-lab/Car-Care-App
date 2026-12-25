@@ -1,2 +1,0 @@
-Meine Garage V0.33 – 25.12.2026
-Zwei 80er-Designs mit eigener Oberfläche: Terminal (grün) und Vektor (orange).
