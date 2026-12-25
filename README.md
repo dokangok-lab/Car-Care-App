@@ -12,7 +12,7 @@ Fahrzeug-App fürs Handy: Fahrtenbuch, Tankbuch, Kosten, Wartungsplaner, Rückru
 Auf dem Handy bleibt die App immer im Hochformat. Android sperrt das über das Manifest. iPhones erlauben das nicht, dort dreht die App ihr Bild zurück.
 
 ## Design und Farben
-Sieben Designs (Standard, Pur, Sport, Weich, Glas, Klassik, Lucid Glass), jeweils hell und dunkel, dazu neun Farben, eigene Farbe oder die Farbe vom Auto. Zu finden unter Konto oder im Menü.
+Neun Designs (Standard, Pur, Sport, Weich, Glas, Klassik, Lucid Glass, 80er Terminal, 80er Vektor), jeweils hell und dunkel, dazu neun Farben, eigene Farbe oder die Farbe vom Auto. Zu finden unter Konto oder im Menü.
 
 ## Tipps und Tricks
 Pflege, Reinigung und Technik passend zu Kraftstoff, Karosserie, Lack, Alter und Ausstattung. Eigene Texte nach ADAC, AUTO BILD, The AA und den in der App genannten Seiten.
@@ -51,4 +51,4 @@ Nur nach Zustimmung: Strecke über routing.openstreetmap.de (OSRM), Ortsnamen ü
 
 Fotos freigestellt, Kennzeichen geleert, umfärbbar gemacht und mit Schatten versehen, Lizenz der Bearbeitungen wie beim Original.
 
-Symbole: Phosphor Icons (MIT). QR-Code: qrcode-generator von Kazuhiko Arase (MIT).
+Symbole: Phosphor Icons (MIT). Schrift `schrift-80er.woff2`: VT323 von Peter Hull (SIL Open Font License 1.1, https://openfontlicense.org). QR-Code: qrcode-generator von Kazuhiko Arase (MIT).
