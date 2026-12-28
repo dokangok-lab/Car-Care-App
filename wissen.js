@@ -6,9 +6,10 @@ vw:['findservicehistory.de, VW','https://www.findservicehistory.de/welches-motor
 tig:['Autodoc, Tiguan','https://www.autodoc.de/info/vw-tiguan-welches-motoroel'],
 evo:['Autodoc, 1.5 TSI','https://www.autodoc.de/autoteile/motorol-12094/vw/tiguan/tiguan-ad1/134740-1-5-tsi'],
 ibi:['carwiki.de, Ibiza','https://carwiki.de/seat-ibiza-oelwechsel-motoroel/'],
-norm:['Welches-Öl, Freigaben','https://welches-oel.de/faq/was-bedeuten-die-motoroelfreigaben'],
-bmw:['richtigesoel.de, BMW','https://richtigesoel.de/bmw-1er/'],
+norm:['Welches-Öl, Freigaben','https://www.welches-oel.de/faq/was-bedeuten-die-motoroelfreigaben'],
+bmw:['blog.mtautoparts.com','https://blog.mtautoparts.com/'],
 mb:['findservicehistory.de, Mercedes','https://www.findservicehistory.de/welches-motoroel/mercedes-benz'],
+mbp:['motoroel-portal.de','https://www.motoroel-portal.de/'],
 mbm:['Autodoc, Mercedes-Mengen','https://www.autodoc.de/s/motorol-fullmenge-tabelle-mercedes'],
 ford:['carwiki.de, Focus','https://carwiki.de/ford-focus-welches-oel-nachfuellen/'],
 opel:['findservicehistory.de, Opel','https://www.findservicehistory.de/welches-motoroel/opel'],
@@ -47,7 +48,8 @@ bmwD:[['BMW Longlife-01','5W-30 oder 5W-40',0,2005,'Nur ohne Partikelfilter.'],[
 mbB:[['MB 229.5','5W-40 oder 0W-40',0,2017,'MB 229.3 ist die ältere Fassung, 229.5 ist besser.'],['MB 229.51 oder 229.52','5W-30',2018,0,'Mit Partikelfilter.'],['MB 229.71 oder 229.72','0W-20',2018,0,'Nur wenn das Handbuch diese Nummer nennt.']],
 mbD:[['MB 229.5','5W-40',0,2006,'Nur ohne Partikelfilter.'],['MB 229.51 oder 229.52','5W-30',2005,0,'Für Diesel mit Partikelfilter.'],['MB 229.71 oder 229.72','0W-20',2019,0,'Nur wenn das Handbuch diese Nummer nennt.']],
 fordEB:[['Ford WSS-M2C948-B','5W-20',0,0,'Für die EcoBoost-Motoren.']],
-fordB:[['Ford WSS-M2C913-D','5W-30',0,0,'Ersetzt die ältere 913-C.']],
+fordB:[['Ford WSS-M2C913-D','5W-30',0,0,'Ersetzt die ältere 913-C.'],['Ford WSS-M2C948-B','5W-20',0,0,'Bei vielen Benzinern auch erlaubt. Schau ins Handbuch.']],
+fordE:[['Ford WSS-M2C952-A1','0W-20',0,0,'Der 1.5 EcoBlue braucht dieses dünne Öl.']],
 fordD:[['Ford WSS-M2C913-D','5W-30',0,2015,'Ersetzt die ältere 913-C.'],['Ford WSS-M2C950-A','0W-30',2015,0,'Für die neueren Diesel, auch EcoBlue.']],
 fordH:[['Ford-Norm im Handbuch (WSS-M2C…)','0W-20',0,0,'Vollhybride haben eine eigene Nummer. Schau vor dem Kauf ins Handbuch.']],
 gmB:[['GM dexos2','5W-30',0,2017,'Ersetzt die alten Nummern GM-LL-A-025 und B-025.'],['GM dexos1 Gen 2','5W-30',2018,0,''],['Opel OV0401547','0W-20',2019,0,'Nur wenn das Handbuch diese Nummer nennt.']],
@@ -125,7 +127,7 @@ const MFAM=[
 {t:x=>wVG(x)&&x.B&&x.l==1.2&&x.N(/TSI|TFSI/),n:'EA111',st:'K',m:[3.6,3.9],q:['vw'],s:[['Steuerkette','hoch','Die Kette der frühen 1.2 TSI kann sich längen und überspringen. Spätere Motoren haben einen besseren Satz.','Rasseln in den ersten Sekunden nach dem Kaltstart, Motorlampe.']]},
 {t:x=>wVG(x)&&x.B&&x.l==1.2,n:'EA111, drei Zylinder',st:'K',m:[2.8,3.2],q:['vw'],s:[['Steuerkette und Ventile','hoch','Beim Dreizylinder kann die Kette überspringen, vor allem beim Abstellen mit eingelegtem Gang am Hang. Auch verbrannte Ventile sind bekannt.','Rasseln nach dem Start, läuft nur auf zwei Zylindern, Motorlampe blinkt.']]},
 {t:x=>wVG(x)&&x.h&&x.l==1.4,n:'EA211 mit Elektromotor',st:'R',m:[4,4],q:['vw']},
-{t:x=>wVG(x)&&x.B&&x.l==1.4&&x.N(/TSI|TFSI/)&&(x.v>=2012&&!x.i(WALT)||x.N(/BlueGT|ACT|COD/)||x.cc==1395||/^(125|150)$/.test(x.ps)&&(x.v>=2014||x.j>=2015)),n:'EA211',st:'R',m:[4,4],q:['vw']},
+{t:x=>wVG(x)&&x.B&&x.l==1.4&&x.N(/TSI|TFSI/)&&(x.v>=2012&&!x.i(WALT)||x.N(/BlueGT|ACT|COD/)||x.cc==1395||/^(125|150)$/.test(x.ps)&&(x.v>=2014||x.j>=2015)),n:'EA211',st:'R',m:[4,4],q:['vw'],sb:'Für den 1.4 TSI nennt VW 210.000 km.'},
 {t:x=>wVG(x)&&x.B&&x.l==1.4&&x.N(/TSI|TFSI/),n:'EA111',st:'K',m:[3.3,3.6],q:['vw'],s:[['Steuerkette','hoch','Kette und Spanner sind bei den 1.4 TSI bis etwa 2012 die bekannteste Schwäche.','Rasseln in den ersten Sekunden nach dem Kaltstart, Motorlampe.'],['Kolben beim Doppelaufgeladenen','mittel','Die Motoren mit Kompressor und Turbo (140 bis 185 PS) können Kolbenschäden bekommen.','Ungleichmäßiger Lauf, Leistungsverlust, Ölverbrauch.']]},
 {t:x=>wVG(x)&&x.l==1.5&&!x.d,n:'EA211 evo',st:'R',m:[4.3,4.3],q:['evo','ibi'],s:[['Ruckeln bei kaltem Motor','mittel','Frühe 1.5 TSI (2017 bis etwa 2020) ruckeln beim Anfahren, solange der Motor kalt ist. Dafür gibt es neue Software.','Ruckeln beim Anfahren in den ersten Minuten, vor allem mit Schaltgetriebe.']]},
 {t:x=>wVG(x)&&x.B&&x.l==1.4&&x.N(/FSI/)||wVG(x)&&x.B&&x.l==1.6&&x.N(/FSI/),n:'EA111 FSI',st:'K',s:[WS.kette,['Ablagerungen an den Ventilen','mittel','Bei Direkteinspritzern setzt sich Ruß an den Einlassventilen ab.','Unruhiger Leerlauf, Leistung fehlt.']]},
@@ -169,8 +171,8 @@ const MFAM=[
 // Mercedes
 {t:x=>x.m(/^mercedes/)&&x.d&&x.i(/\b(a|b|cla|gla)[ -]|mercedes-(a|b|cla|gla)/)&&x.N(/1[68]0/)&&x.ps<=116&&x.j<=2019&&x.j>=2012,n:'OM607 / OM608 (1,5 Liter von Renault)',st:'R',o:[['MB 226.51, 229.51 oder 229.52','5W-30',0,0,'Der 1,5-Liter-Diesel stammt von Renault.']],q:['mb'],s:[WS.agr,WS.dpf]},
 {t:x=>x.m(/^mercedes/)&&x.d&&x.cc!=2685&&!x.i(/vito|sprinter|viano|v-klasse|citan|t-klasse|eqt/)&&(x.cc==2987||x.N(/\b(280|300|320|350)\b.*(CDI|BlueTEC|d\b)/i)&&x.ps>=190&&x.ps<=265&&!x.h&&!x.N(/300 d/)&&x.j<=2017),n:'OM642, V6',st:'K',m:[8,8.5],q:['mbm'],s:[['Undichter Ölkühler','hoch','Die Dichtungen sitzen tief zwischen den Zylindern. Das Teil ist billig, die Arbeit teuer.','Öl läuft hinten am Motor herunter, Ölgeruch.'],['Klappen im Ansaugrohr','mittel','Der Stellmotor fällt oft aus, weil Öl darauf tropft.','Notlauf, Motorlampe.'],WS.agr]},
-{t:x=>x.m(/^mercedes/)&&x.d&&!x.i(/vito|sprinter|viano|v-klasse|citan|t-klasse|eqt/)&&x.N(/\b(180|200|220|250|300)\b/)&&x.j>=2009&&x.j<=2018&&!/^(150|160|190|194|195|197|245|265)$/.test(x.ps)&&!(x.i(/205/)&&x.ps<=136),n:'OM651',st:'K',m:x=>x.i(/glc/)?0:[6.5,6.5],mh:x=>x.i(/glc/)?'Händler nennen 6,5 bis 8,0 l. Das ist zu ungenau, schau ins Handbuch.':'',q:['mbm'],s:[['Injektoren','mittel','Bei frühen Motoren (bis etwa 2011) fielen Injektoren reihenweise aus.','Ruckeln, Notlauf, schlechter Start.'],['Steuerkette','mittel','Sitzt auf der Getriebeseite. Bei frühen Motoren hinhören.','Rasseln nach dem Kaltstart.'],WS.adb]},
-{t:x=>x.m(/^mercedes/)&&x.d&&!x.i(/vito|sprinter|viano|v-klasse|citan|t-klasse|eqt/)&&x.N(/\b(180|200|220|250|300)\b/)&&x.j>=2016&&!(x.i(/205/)&&x.ps<=136),n:'OM654',st:'K',m:[6.5,6.5],q:['mbm'],s:[WS.adb,WS.dpf]},
+{t:x=>x.m(/^mercedes/)&&x.d&&!x.i(/vito|sprinter|viano|v-klasse|citan|t-klasse|eqt/)&&x.N(/\b(180|200|220|250|300)\b/)&&x.j>=2009&&x.j<=2018&&!/^(150|160|190|194|195|197|245|265)$/.test(x.ps)&&!(x.i(/205/)&&x.ps<=136),n:'OM651',st:'K',m:x=>x.i(/glc/)?0:[6.5,6.5],mh:x=>x.i(/glc/)?'Autodoc nennt 7,5 bis 8,0 l, andere 6,5 l. Das ist zu ungenau, schau ins Handbuch.':'',q:['mbp','mbm'],s:[['Injektoren','mittel','Bei frühen Motoren (bis etwa 2011) fielen Injektoren reihenweise aus.','Ruckeln, Notlauf, schlechter Start.'],['Steuerkette','mittel','Sitzt auf der Getriebeseite. Bei frühen Motoren hinhören.','Rasseln nach dem Kaltstart.'],WS.adb]},
+{t:x=>x.m(/^mercedes/)&&x.d&&!x.i(/vito|sprinter|viano|v-klasse|citan|t-klasse|eqt/)&&x.N(/\b(180|200|220|250|300)\b/)&&x.j>=2016&&!(x.i(/205/)&&x.ps<=136),n:'OM654',st:'K',m:[6.5,6.5],q:['mbp'],s:[WS.adb,WS.dpf]},
 {t:x=>x.m(/^mercedes/)&&x.B&&x.N(/Kompressor|CGI/)&&x.j>=2002&&x.j<=2014&&x.N(/\b(160|180|200|230|250)\b/),n:'M271',st:'K',m:[5.5,6],q:['mbm'],s:[['Steuerkette und Nockenwellenversteller','hoch','Kette längt sich, die Räder der Versteller verschleißen. Besonders bis etwa 2010.','Rasseln nach dem Kaltstart, Motorlampe.']]},
 {t:x=>x.m(/^mercedes/)&&x.B&&x.N(/\b(230|280|300|350|450|500|550)\b/)&&x.j>=2004&&x.j<=2008,n:'M272 / M273',st:'K',s:[['Rad der Ausgleichswelle','hoch','Bei Motoren bis etwa 2006/2007 verschleißen Zahnräder im Motor. Die Reparatur ist sehr teuer.','Motorlampe mit Fehlern zur Nockenwelle. Vor dem Kauf die Motornummer prüfen lassen.']]},
 {t:x=>x.m(/^mercedes/)&&!x.e&&x.kr&&!x.i(/citan|t-klasse/),n:'',st:x=>x.N(/\b\d* ?(180 d)\b/)&&x.ps<=116?'':'K',s:x=>x.d?[WS.dpf,WS.adb]:[]},
@@ -179,12 +181,15 @@ const MFAM=[
 {t:x=>x.m(/^ford/)&&x.h&&x.l==1&&x.N(/EcoBoost/),n:'1.0 EcoBoost Hybrid',st:'',m:[4.5,4.6],q:['ford'],sb:'Je nach Baujahr Zahnriemen im Öl oder Kette. Mit der FIN bei Ford fragen.',s:[WS.nass]},
 {t:x=>x.m(/^ford/)&&x.B&&x.l==1.5&&x.N(/EcoBoost/)&&(x.v>=2018||x.i(/fiesta|puma|focus-4|kuga-3/)),n:'1.5 EcoBoost, drei Zylinder',st:'N',m:[4.75,4.75],q:['ford'],s:[WS.nass]},
 {t:x=>x.m(/^ford/)&&x.B&&x.l==1.5&&x.N(/EcoBoost/),n:'1.5 EcoBoost, vier Zylinder',st:'R',m:[4.05,4.05],q:['ford']},
-{t:x=>x.m(/^ford/)&&x.B&&x.l==1.6&&x.N(/EcoBoost/),n:'1.6 EcoBoost',st:'R',s:[['Überhitzung, Rückruf','hoch','Fehlt Kühlwasser, kann der Zylinderkopf reißen. Ford hat viele Autos zurückgerufen.','Kühlwasser sinkt, Temperaturwarnung. Mit der FIN bei Ford fragen, ob der Rückruf erledigt ist.']]},
+{t:x=>x.m(/^ford/)&&x.B&&x.l==1.6&&x.N(/EcoBoost/),n:'1.6 EcoBoost',st:'R',m:[4.05,4.05],q:['ford'],s:[['Überhitzung, Rückruf','hoch','Fehlt Kühlwasser, kann der Zylinderkopf reißen. Ford hat viele Autos zurückgerufen.','Kühlwasser sinkt, Temperaturwarnung. Mit der FIN bei Ford fragen, ob der Rückruf erledigt ist.']]},
 {t:x=>x.m(/^ford/)&&x.d&&x.l==2&&x.N(/EcoBlue/),n:'2.0 EcoBlue',st:'N',m:[6.4,6.4],q:['ford'],s:[WS.nass,WS.adb]},
-{t:x=>x.m(/^ford/)&&x.d&&x.l==1.5&&x.N(/TDCi/),n:'1.5 TDCi (von PSA)',st:'R',m:[3.85,3.85],q:['ford'],s:[WS.agr,WS.dpf]},
-{t:x=>x.m(/^ford/)&&x.d&&x.l==1.6,n:'1.6 TDCi (von PSA)',st:'R',s:[['Turbolader und Ölschlamm','hoch','Undichte Injektoren lassen Ruß ins Öl. Dann bekommt der Turbo zu wenig Öl.','Pfeifen, Leistung fehlt, Rußspuren an den Injektoren. Öl jedes Jahr wechseln.'],WS.dpf]},
-{t:x=>x.m(/^ford/)&&x.d&&x.l==2,n:'2.0 TDCi (von PSA)',st:'R',m:[5.65,6.1],q:['ford'],s:[WS.agr,WS.dpf]},
-{t:x=>x.m(/^ford/)&&x.B&&x.l==1.6&&x.N(/Ti/),n:'1.6 Ti-VCT',st:'R',m:[4.05,4.05],q:['ford']},
+{t:x=>x.m(/^ford/)&&x.d&&x.l==1.5&&x.N(/EcoBlue/),n:'1.5 EcoBlue',st:'',m:[3.83,3.83],q:['ford'],o:OE.fordE,s:[WS.agr,WS.adb]},
+{t:x=>x.m(/^ford/)&&x.d&&x.l==1.5&&x.N(/TDCi/),n:'1.5 TDCi (von PSA)',st:'R',m:[3.85,3.85],q:['ford'],o:OE.fordD.slice(1).map(o=>[o[0],o[1],0,0,o[4]]),s:[WS.agr,WS.dpf]},
+{t:x=>x.m(/^ford/)&&x.d&&x.l==1.6,n:'1.6 TDCi (von PSA)',st:'R',m:x=>/^(90|109)$/.test(x.ps)&&x.v<2011?[3.8,3.8]:0,q:['ford'],s:[['Turbolader und Ölschlamm','hoch','Undichte Injektoren lassen Ruß ins Öl. Dann bekommt der Turbo zu wenig Öl.','Pfeifen, Leistung fehlt, Rußspuren an den Injektoren. Öl jedes Jahr wechseln.'],WS.dpf]},
+{t:x=>x.m(/^ford/)&&x.d&&x.l==2,n:'2.0 TDCi (von PSA)',st:'R',m:x=>x.i(/focus-2|c-max-1/)?[5.5,5.5]:x.i(/focus/)?[5.65,5.65]:[5.65,6.1],q:['ford'],s:[WS.agr,WS.dpf]},
+{t:x=>x.m(/^ford/)&&x.d&&x.l==1.8,n:'1.8 TDCi',st:'',m:[5.6,5.6],q:['ford']},
+{t:x=>x.m(/^ford/)&&x.B&&x.l==1.6,n:'1.6 Benziner',st:'R',m:x=>x.ps==85||x.ps>=117?[4.6,4.6]:[4.05,4.1],q:['ford']},
+{t:x=>x.m(/^ford/)&&x.B&&x.l==1.8,n:'1.8 Benziner',st:'K',m:[4.3,4.3],q:['ford']},
 // Stellantis (Peugeot, Citroën, DS und neue Opel, Fiat, Jeep)
 {t:x=>x.i(/\b(107|108)\b|citroen-c1/)&&x.B&&x.l==1,n:'1KR-FE (von Toyota)',st:'K',m:[3.1,3.3],q:['toy']},
 {t:x=>wPSA(x)&&x.h&&x.l==1.2,n:'1.2 Hybrid',st:'K',m:[3.5,3.5],q:['psa'],o:OE.psaHY},
@@ -262,10 +267,10 @@ const MFAM=[
 
 // Eigenheiten ganzer Modelle, mit Quellen
 const MODW=[
-{t:x=>x.i(/tiguan-(2|allspace)|\bad1\b|\bbw2\b/),n:'Tiguan 2',q:[['gebrauchtwagenberater.de','https://www.gebrauchtwagenberater.de/vw-tiguan-mk2-probleme'],['au7o.io','https://au7o.io/de/known-issues/volkswagen-tiguan']],l:[
-['DSG: Ruckeln und Mechatronik','mittel','Das Doppelkupplungsgetriebe kann beim Anfahren ruckeln. Regelmäßiger Ölwechsel hilft. Je nach Getriebe sind 60.000 oder 120.000 km üblich.','Ruckeln beim Anfahren und Rangieren, Getriebemeldung im Display.'],
+{t:x=>x.i(/tiguan-(2|allspace)|\bad1\b|\bbw2\b/),n:'Tiguan 2',q:[['gebrauchtwagenberater.de','https://gebrauchtwagenberater.de/vw-tiguan-mk2-probleme/'],['au7o.io','https://au7o.io/de/known-issues/volkswagen-tiguan']],l:[
+['DSG: Ruckeln und Mechatronik','mittel','Das Doppelkupplungsgetriebe kann beim Anfahren ruckeln. Regelmäßiger Ölwechsel hilft: beim 1.4 TSI (6 Gänge) alle 60.000 km, beim 1.5 TSI (7 Gänge) alle 120.000 km. Beim 2.0 TDI hängt es vom Getriebe ab.','Ruckeln beim Anfahren und Rangieren, Getriebemeldung im Display.'],
 ['Panoramadach undicht oder laut','mittel','Verstopfte Abläufe lassen Wasser in den Innenraum. Das Dach kann auch knarzen.','Feuchte Fußmatten, Geruch, Knarzen auf schlechter Straße.'],
-['Fahrwerk und Bremsscheiben','mittel','Achsaufhängung und Bremsscheiben fallen bei der HU öfter auf.','Poltern über Bodenwellen, Rillen oder Rostrand an der Scheibe.']]},
+['Fahrwerk und Bremsscheiben','mittel','Achsaufhängung und Bremsscheiben fallen bei der HU öfter auf.','Poltern über Bodenwellen, Rillen oder Rostrand an der Scheibe.']],r:'Panoramadach (gebaut bis Juli 2018), Frontairbag (bis September 2018), Anhängerkupplung (2015 bis 2018), Dachspoiler der R-Line (2015 bis 2019), 1.5 TSI mit Schaltgetriebe (Mai und Juni 2019), Bremspedal (2020), Radlager (2021), Motorabdeckung (2020 bis 2022) und Hybrid-Batterie (bis 2022).'},
 {t:x=>x.i(/ibiza-(kj|5)|\bkj1?\b/),n:'Ibiza 5',q:[['carwiki.de','https://carwiki.de/seat-ibiza-probleme/']],l:[
 ['Bremsscheiben und Licht bei der HU','mittel','Bei der HU fallen beim Ibiza oft Bremsscheiben, Abblendlicht und Gummis an den Lenkgelenken auf.','Rillen oder Rostrand an der Scheibe, ungleiches Licht an der Wand.']]}];
 // Schwächen nach Antrieb, für alle Autos
@@ -274,6 +279,8 @@ H:[['Bremsscheiben rosten','mittel','Die Bremse arbeitet wenig, weil der Elektro
 
 // Transporter haben oft mehr Öl als der gleiche Motor im Pkw, deshalb dort keine Menge
 const wVan=x=>x.i(/transporter|multivan|caravelle|california|crafter|amarok|touareg|transit|tourneo-custom|ranger|expert|jumpy|traveller|citroen-spacetourer|vivaro|zafira-life|proace-(?!city)|trafic|master|scudo|ulysse|sprinter|vito|viano|v-klasse|man-tge|hiace/)&&!x.i(/connect/)||x.m(/^vw/)&&x.i(/-t[567]\b|(^| )t[567]( |$)/);
+// Zum Weiterlesen, je Motorfamilie
+const WLES=F=>{const b='https://gebrauchtwagenberater.de/';return/^EA211/.test(F.n)?['Mehr zum EA211',b+'vw-ea211-probleme/']:/^EA288/.test(F.n)?['Mehr zum EA288',b+'vw-ea288-probleme/']:F.n=='Pumpe-Düse'&&F.x.l==1.9?['Mehr zum 1.9 TDI',b+'probleme-schwachstellen-beim-1-9-tdi-ea188/']:null};
 // Zugang für die App
 const wFam=(c,e)=>{const x=wx(c,e),f=x.kr&&!x.e?MFAM.find(y=>{try{return y.t(x)}catch(_){return 0}}):null,z=k=>typeof f?.[k]=='function'?f[k](x):f?.[k];return{x,n:z('n')||'',st:z('st')||'',m:!f?.mv&&wVan(x)?null:z('m')||null,mh:z('mh')||'',s:z('s')||[],sb:f?.sb||'',o:f?.pd?/^(68|90|110)$/.test(x.ps)&&x.l==1.9?OE.vwVP:OE.vwPD:z('o')||null,q:f?.q||[],ea:f?.ea}};
 const lText=m=>m?m[0]==m[1]?nf(m[0],2).replace(/(,\d*?)0+$/,'$1').replace(/,$/,'')+' l':`${nf(m[0],2).replace(/(,\d*?)0+$/,'$1').replace(/,$/,'')} bis ${nf(m[1],2).replace(/(,\d*?)0+$/,'$1').replace(/,$/,'')} l`:'';
@@ -291,7 +298,7 @@ const wKurz=c=>{if(c.kraft=='Elektro')return'Kühlmittel, Bremse';if(!c.motor)re
 const ST={R:'Zahnriemen',K:'Steuerkette',N:'Zahnriemen im Ölbad'};
 function wRiemen(c){if(!c.motor||c.typ=='L405')return{};const F=wFam(c);if(!F.st&&!F.sb)return{};const m=esc(c.motor);
  return F.st=='K'?{n:'Steuerkette',p:1,w:0,b:`Der ${m} hat eine Kette statt Zahnriemen. Einen festen Wechsel gibt es meist nicht. Rasselt es in den ersten Sekunden nach dem Kaltstart, lass sie bald prüfen.`}
- :F.st=='R'?{n:'Zahnriemen',b:`Der ${m} hat einen Zahnriemen. Lass dir den Abstand für deine FIN nennen und trag ihn im Wartungsplaner ein. Wasserpumpe und Spannrollen gleich mitwechseln. Reißt der Riemen, ist der Motor meist kaputt.`}
+ :F.st=='R'?{n:'Zahnriemen',b:`Der ${m} hat einen Zahnriemen. Lass dir den Abstand für deine FIN nennen und trag ihn im Wartungsplaner ein. Wasserpumpe und Spannrollen gleich mitwechseln. Reißt der Riemen, ist der Motor meist kaputt.${F.sb?' '+F.sb:''}`}
  :{n:F.st?'Zahnriemen im Ölbad':'Zahnriemen oder Steuerkette',b:`${F.st?`Beim ${m} läuft der Riemen im Motoröl. Nur Öl mit der richtigen Freigabe nehmen und den Ölwechsel nie überziehen. Lass dir den Abstand für deine FIN nennen, er wurde teils verkürzt.`:''} ${F.sb}`.trim()}}
 // Übrige Flüssigkeiten
 function wRest(c){const x=wx(c),mb=x.m(/^mercedes/),vg=wVG(x),fi=x.m(/^(fiat|alfa romeo|abarth|lancia)/),j=x.j,R=[],L=c.typ=='L405';

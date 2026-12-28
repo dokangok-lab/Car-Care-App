@@ -23,6 +23,9 @@ Nur nach Zustimmung: Strecke über routing.openstreetmap.de (OSRM), Ortsnamen ü
 ## Fahrzeugwissen
 `wissen.js`: Ölfreigaben, Mengen, Zahnriemen oder Kette, Kühlmittel, Bremsflüssigkeit und bekannte Schwächen je Motorfamilie. Freigaben und Mengen nach den in der App verlinkten Quellen, in eigenen Worten. Schwächen ohne Quelle sind allgemeines Fachwissen. Alles ohne Gewähr, verbindlich ist die Betriebsanleitung.
 
+## Abschlussbericht
+`bericht.js` rechnet Ausgaben, Arbeiten, Verbrauch und Wertverlust für einen Zeitraum zusammen und schreibt daraus direkt auf dem Gerät eine PDF-Datei. Nichts wird hochgeladen.
+
 ## Motordaten
 `motoren.js`: Spiel „Autohändler“, eigene Ergänzungen und VCA Car Fuel Data 2000–2013 (Contains public sector information licensed under the Open Government Licence v2.0, https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/). Angaben ohne Gewähr, es gilt der Fahrzeugschein.
 
