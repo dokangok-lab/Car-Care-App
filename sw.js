@@ -1,5 +1,5 @@
-const CACHE='garage-v0.38';
-const D=['./','index.html','app.js','daten.js','autos.js','motoren.js','wissen.js','bericht.js','icons.js','qrcode.js','icon.svg','schrift-80er.woff2','kennzeichen-mittel.woff2','kennzeichen-eng.woff2'];
+const CACHE='garage-v0.39';
+const D=['./','index.html','app.js','daten.js','autos.js','motoren.js','wissen.js','bericht.js','icons.js','qrcode.js','icon.svg','schrift-80er.woff2','rad-dopp-silber.webp','rad-dopp-bi.webp','rad-fuenf-silber.webp','rad-fuenf-bi.webp','rad-viel-silber.webp','rad-viel-schwarz.webp','rad-dreh-bi.webp','rad-aero-bi.webp','rad-kappe-silber.webp','rad-stahl-stahl.webp','kennzeichen-mittel.woff2','kennzeichen-eng.woff2'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(D)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('garage-')&&x!=CACHE&&x!='garage-autos').map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 // Erst Netz, sonst Speicher. Fremde Adressen (Spritpreise) bleiben unberuehrt.
