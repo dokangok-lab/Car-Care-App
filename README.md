@@ -20,6 +20,9 @@ Pflege, Reinigung und Technik passend zu Kraftstoff, Karosserie, Lack, Alter und
 ## Fahrten mit Standort
 Nur nach Zustimmung: Strecke über routing.openstreetmap.de (OSRM), Ortsnamen über photon.komoot.io oder nominatim.openstreetmap.org, Karte über tile.openstreetmap.org. Daten © OpenStreetMap-Mitwirkende (ODbL).
 
+## Fahrzeugwissen
+`wissen.js`: Ölfreigaben, Mengen, Zahnriemen oder Kette, Kühlmittel, Bremsflüssigkeit und bekannte Schwächen je Motorfamilie. Freigaben und Mengen nach den in der App verlinkten Quellen, in eigenen Worten. Schwächen ohne Quelle sind allgemeines Fachwissen. Alles ohne Gewähr, verbindlich ist die Betriebsanleitung.
+
 ## Motordaten
 `motoren.js`: Spiel „Autohändler“, eigene Ergänzungen und VCA Car Fuel Data 2000–2013 (Contains public sector information licensed under the Open Government Licence v2.0, https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/). Angaben ohne Gewähr, es gilt der Fahrzeugschein.
 
