@@ -23,6 +23,12 @@ Nur nach Zustimmung: Strecke über routing.openstreetmap.de (OSRM), Ortsnamen ü
 ## Fahrzeugwissen
 `wissen.js`: Ölfreigaben, Mengen, Zahnriemen oder Kette, Kühlmittel, Bremsflüssigkeit und bekannte Schwächen je Motorfamilie. Freigaben und Mengen nach den in der App verlinkten Quellen, in eigenen Worten. Schwächen ohne Quelle sind allgemeines Fachwissen. Alles ohne Gewähr, verbindlich ist die Betriebsanleitung.
 
+## Fahrzeugschein einlesen
+`lesen.js` liest ein Foto der Zulassungsbescheinigung Teil I direkt auf dem Gerät (Worker, keine Übertragung). `schein.js` ordnet die Felder zu, zeigt sie zum Prüfen und übernimmt sie. Aufbau des Formulars nach Anlage 6 FZV, Prüfziffer der FIN nach dem Verfahren des KBA. Alles ohne Gewähr, bitte immer mit dem Schein vergleichen.
+- Texterkennung `lesen-1.onnx` bis `lesen-3.onnx`: PP-OCRv6 aus PaddleOCR (https://github.com/PaddlePaddle/PaddleOCR), Apache License 2.0. Geändert: auf lateinische Zeichen gekürzt, Gewichte in halber Genauigkeit gespeichert.
+- Rechenwerk `ort.wasm.min.js`, `ort-wasm-simd.wasm`: ONNX Runtime Web 1.18.0 (https://github.com/microsoft/onnxruntime), Copyright Microsoft Corporation, MIT.
+- Lizenztexte in `LIZENZEN Texterkennung.txt`.
+
 ## Abschlussbericht
 `bericht.js` rechnet Ausgaben, Arbeiten, Verbrauch und Wertverlust für einen Zeitraum zusammen und schreibt daraus direkt auf dem Gerät eine PDF-Datei. Nichts wird hochgeladen.
 
