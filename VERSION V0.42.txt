@@ -1,0 +1,2 @@
+Meine Garage V0.42 – 30.12.2026
+Fahrtenbuch: Fahrzeit wird aus Kilometern und Durchschnittsgeschwindigkeit berechnet.
