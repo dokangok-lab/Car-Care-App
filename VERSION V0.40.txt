@@ -1,2 +1,0 @@
-Meine Garage V0.40 – 29.12.2026
-Fahrzeugschein einlesen: Foto machen, die App füllt die Daten auf dem Gerät aus. Karte mit gezeichneter Strecke nach jeder Fahrt mit Standort.
